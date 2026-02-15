@@ -333,7 +333,7 @@ export default function ValentinePage() {
 							</p>
 						</div>
 
-						<div className='absolute top-30 text-white text-sm animate-bounce'>
+						<div className='absolute top-28 text-white text-sm animate-bounce'>
 							⬆ Swipe up
 						</div>
 					</motion.div>
