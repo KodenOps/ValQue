@@ -3,14 +3,16 @@
 import { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Confetti from 'react-confetti';
-import image_2 from '@/public/image/2.jpeg';
-import image_1 from '@/public/image/1.jpeg';
-import image_3 from '@/public/image/3.jpeg';
-import image_4 from '@/public/image/4.jpeg';
-import image_5 from '@/public/image/5.jpeg';
-import image_6 from '@/public/image/6.jpeg';
-import image_7 from '@/public/image/7.jpeg';
-import image_8 from '@/public/image/8.jpeg';
+import image_2 from '@/public/image/2.jpg';
+import image_1 from '@/public/image/1.jpg';
+import image_3 from '@/public/image/3.jpg';
+import image_4 from '@/public/image/4.jpg';
+import image_5 from '@/public/image/5.jpg';
+import image_6 from '@/public/image/6.jpg';
+import image_7 from '@/public/image/7.jpg';
+import image_8 from '@/public/image/8.jpg';
+import image_9 from '@/public/image/9.jpg';
+import image_10 from '@/public/image/10.jpg';
 import que from '@/public/image/que.png';
 const romantic = new URL('./sounds/romanticj.mp3', import.meta.url).href;
 const yesSound = new URL('./sounds/romantic.mp3', import.meta.url).href;
@@ -99,14 +101,14 @@ const loveCards = [
 	},
 	{
 		id: 9,
-		image: image_1,
+		image: image_9,
 		text: 'You bring me peace 🕊️',
 		longtext:
 			'In a world full of chaos and noise, you bring me a sense of peace and tranquility. Being around you makes my heart feel calm and my mind feel clear.',
 	},
 	{
 		id: 10,
-		image: image_2,
+		image: image_10,
 		text: 'You are my forever 💍',
 		longtext:
 			'I want to spend every moment of my life with you. You are not just someone I love – you are the person I want to be with for the rest of my life.',
@@ -302,14 +304,14 @@ export default function ValentinePage() {
 						onDragEnd={(e, info) => {
 							if (info.offset.y < -120) nextStep();
 						}}
-						className='absolute inset-0 flex items-center justify-center'>
+						className='absolute inset-0 flex items-end justify-center'>
 						<div
 							className='absolute inset-0 object-cover bg-cover bg-center'
 							style={{ backgroundImage: `url(${loveCards[step].image.src})` }}
 						/>
 						<div className='absolute inset-0 bg-black/40' />
 
-						<div className='relative z-10 bg-white w-[90%] rounded-sm text-slate-950  font-bold px-6 drop-shadow-lg p-4'>
+						<div className='relative z-10 mb-6 bg-white w-[90%] rounded-sm text-slate-950  font-bold px-6 drop-shadow-lg p-4'>
 							{loveCards[step].id == '???' && (
 								<h2 className='text-xl w-full text-center'>
 									<span className='text-pink-500 text-xl text-center w-full block'>
@@ -331,7 +333,7 @@ export default function ValentinePage() {
 							</p>
 						</div>
 
-						<div className='absolute bottom-30 text-white text-sm animate-bounce'>
+						<div className='absolute top-30 text-white text-sm animate-bounce'>
 							⬆ Swipe up
 						</div>
 					</motion.div>
@@ -347,7 +349,7 @@ export default function ValentinePage() {
 						{!accepted ? (
 							<div className='bg-white/90 p-10 rounded-3xl shadow-2xl text-center max-w-md'>
 								<h1 className='text-2xl font-bold text-pink-600 mb-6'>
-									Dear Morenikeji, Will you be my Valentine? 💘
+									Dear Sugarplum, Will you be my Valentine? 💘
 								</h1>
 
 								<div

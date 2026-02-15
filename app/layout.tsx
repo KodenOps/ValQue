@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-	title: 'Morenikeji',
-	description: 'Specially created for Morenikeji',
+	title: 'LoverX',
+	description: 'Specially created for LoverX',
 };
 
 export default function RootLayout({
