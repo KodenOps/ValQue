@@ -131,7 +131,7 @@ export default function ValentinePage() {
 	const [showReplyModal, setShowReplyModal] = useState(false);
 	const [replyMessage, setReplyMessage] = useState('');
 
-	const YOUR_WHATSAPP_NUMBER = '2349042542863';
+	const YOUR_WHATSAPP_NUMBER = '2347038329044';
 
 	const memeRef = useRef<HTMLAudioElement | null>(null);
 	const yesRef = useRef<HTMLAudioElement | null>(null);
